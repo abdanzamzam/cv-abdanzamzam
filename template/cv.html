@@ -12,7 +12,7 @@
   html { font-size: 10px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
   /* ===== PAGE MARGIN ===== */
-  @page { margin: 5mm; }
+  @page { size: A4; margin: 7mm 6mm; }
 
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -38,7 +38,7 @@
   .header {
     background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
     color: #fff;
-    padding: 3.2rem 3.2rem 2.8rem;
+    padding: 2.8rem 3.2rem 2.4rem;
     position: relative;
     overflow: hidden;
   }
@@ -54,18 +54,19 @@
   }
   .header-content { position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; }
   .header-left { flex: 1; }
-  .header-name { font-size: 3.2rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+  .header-name { font-size: 3.1rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.35rem; }
   .header-name span { color: #38bdf8; }
-  .header-title { font-size: 1.4rem; font-weight: 500; color: #94a3b8; margin-bottom: 0.2rem; }
-  .header-tagline { font-size: 1.1rem; color: #64748b; line-height: 1.6; margin-top: 0.8rem; max-width: 70%; }
+  .header-title { font-size: 1.4rem; font-weight: 500; color: #e2e8f0; margin-bottom: 0.2rem; }
+  .header-tagline { font-size: 1.08rem; color: #cbd5e1; line-height: 1.55; margin-top: 0.7rem; max-width: 82%; }
 
-  .header-contact { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; margin-top: 1.4rem; }
-  .header-contact a {
-    color: #94a3b8; text-decoration: none; font-size: 1rem; display: flex; align-items: center; gap: 0.5rem;
+  .header-contact { display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; margin-top: 1.3rem; }
+  .header-contact a,
+  .header-contact .contact-meta {
+    color: #cbd5e1; text-decoration: none; font-size: 0.98rem; display: flex; align-items: center; gap: 0.45rem;
     transition: color 0.2s;
   }
   .header-contact a:hover { color: #38bdf8; }
-  .header-contact .icon { width: 1.3rem; height: 1.3rem; flex-shrink: 0; }
+  .header-contact .icon { width: 1.25rem; height: 1.25rem; flex-shrink: 0; color: #94a3b8; }
   .header-contact .icon svg { width: 100%; height: 100%; fill: currentColor; }
 
   /* ===== BODY LAYOUT ===== */
@@ -82,40 +83,46 @@
   }
 
   /* ===== SECTION HEADINGS ===== */
-  .section { margin-bottom: 2rem; }
+  .section { margin-bottom: 1.8rem; }
+  .section:last-child { margin-bottom: 0; }
   .section-title {
     font-size: 1.2rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: #0f172a;
-    margin-bottom: 1.2rem;
+    margin-bottom: 1.1rem;
     padding-bottom: 0.4rem;
     border-bottom: 2px solid #38bdf8;
     display: inline-block;
+    break-after: avoid;
+    page-break-after: avoid;
   }
   .section-title-bar {
     display: flex;
     align-items: center;
     gap: 0.8rem;
-    margin-bottom: 1.2rem;
+    margin-bottom: 1.1rem;
+    break-after: avoid;
+    page-break-after: avoid;
   }
+  .section-title-bar .section-title { margin-bottom: 0; }
   .section-title-bar .line {
     flex: 1;
     height: 1px;
     background: #e2e8f0;
   }
   .sidebar .section-title { font-size: 1.05rem; }
-  .sidebar .section { margin-bottom: 1.8rem; }
+  .sidebar .section { margin-bottom: 1.65rem; }
 
   /* ===== SKILLS ===== */
-  .skill-group { margin-bottom: 1.2rem; }
+  .skill-group { margin-bottom: 1.15rem; break-inside: avoid; page-break-inside: avoid; }
   .skill-group:last-child { margin-bottom: 0; }
   .skill-group-title {
     font-size: 1rem;
     font-weight: 600;
     color: #475569;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.45rem;
     text-transform: capitalize;
   }
   .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -133,26 +140,28 @@
   .skill-tag.familiar { background: #f1f5f9; color: #64748b; }
 
   /* ===== EXPERIENCE ===== */
-  .exp-item { margin-bottom: 1.6rem; }
+  .exp-item { margin-bottom: 1.45rem; break-inside: avoid; page-break-inside: avoid; }
   .exp-item:last-child { margin-bottom: 0; }
   .exp-header {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     margin-bottom: 0.3rem;
+    break-after: avoid;
+    page-break-after: avoid;
   }
   .exp-role { font-size: 1.15rem; font-weight: 700; color: #0f172a; }
   .exp-company { font-weight: 600; color: #0284c7; }
   .exp-period { font-size: 0.95rem; color: #64748b; white-space: nowrap; }
-  .exp-location { font-size: 0.9rem; color: #94a3b8; margin-bottom: 0.5rem; }
+  .exp-location { font-size: 0.9rem; color: #94a3b8; margin-bottom: 0.45rem; }
   .exp-highlights { list-style: none; padding: 0; }
   .exp-highlights li {
     position: relative;
     padding-left: 1.2rem;
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.32rem;
     font-size: 0.95rem;
     color: #475569;
-    line-height: 1.55;
+    line-height: 1.52;
   }
   .exp-highlights li::before {
     content: '';
@@ -166,7 +175,7 @@
   }
 
   /* ===== EDUCATION ===== */
-  .edu-item { margin-bottom: 1rem; }
+  .edu-item { margin-bottom: 0.9rem; break-inside: avoid; page-break-inside: avoid; }
   .edu-item:last-child { margin-bottom: 0; }
   .edu-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.2rem; }
   .edu-degree { font-weight: 700; color: #0f172a; font-size: 1rem; }
@@ -174,13 +183,14 @@
   .edu-period { font-size: 0.9rem; color: #94a3b8; white-space: nowrap; }
 
   /* ===== PROJECTS ===== */
-  .project-item { margin-bottom: 1.2rem; }
+  .project-item { margin-bottom: 1.15rem; break-inside: avoid; page-break-inside: avoid; }
   .project-item:last-child { margin-bottom: 0; }
-  .project-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.2rem; }
-  .project-name { font-weight: 700; font-size: 1rem; color: #0f172a; }
-  .project-name a { color: #0284c7; text-decoration: none; }
+  .project-header { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; margin-bottom: 0.2rem; }
+  .project-name { font-weight: 700; font-size: 1rem; color: #0f172a; display: inline-flex; align-items: center; gap: 0.4rem; }
+  .project-name a { color: #0284c7; text-decoration: none; display: inline-flex; align-items: center; }
   .project-name a:hover { text-decoration: underline; }
-  .project-role { font-size: 0.9rem; color: #64748b; }
+  .project-link-icon { width: 1.05rem; height: 1.05rem; fill: currentColor; flex-shrink: 0; }
+  .project-role { font-size: 0.9rem; color: #64748b; white-space: nowrap; }
   .project-desc { font-size: 0.93rem; color: #475569; line-height: 1.5; margin-bottom: 0.2rem; }
   .project-tech { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.3rem; }
   .project-tech span {
@@ -208,10 +218,12 @@
   .achieve-item {
     display: flex;
     gap: 0.6rem;
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.55rem;
     font-size: 0.93rem;
     color: #475569;
     line-height: 1.5;
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
   .achieve-bullet {
     width: 0.4rem;
@@ -223,34 +235,48 @@
   }
 
   /* ===== CERTIFICATION ===== */
-  .cert-item { margin-bottom: 0.6rem; }
+  .cert-item { margin-bottom: 0.55rem; break-inside: avoid; page-break-inside: avoid; }
   .cert-name { font-size: 0.95rem; font-weight: 600; color: #0f172a; }
   .cert-issuer { font-size: 0.9rem; color: #64748b; }
   .cert-issuer span { color: #94a3b8; }
 
   /* ===== VOLUNTEER ===== */
-  .vol-item { margin-bottom: 0.8rem; }
+  .vol-item { margin-bottom: 0.75rem; break-inside: avoid; page-break-inside: avoid; }
   .vol-item:last-child { margin-bottom: 0; }
   .vol-role { font-weight: 600; font-size: 0.95rem; color: #0f172a; }
   .vol-org { font-size: 0.9rem; color: #64748b; }
   .vol-period { font-size: 0.85rem; color: #94a3b8; }
-  .vol-desc { font-size: 0.9rem; color: #475569; margin-top: 0.2rem; line-height: 1.5; }
+  .vol-desc { font-size: 0.9rem; color: #475569; margin-top: 0.2rem; line-height: 1.48; }
 
   /* ===== SUMMARY IN SIDEBAR ===== */
   .summary-text {
     font-size: 0.92rem;
     color: #475569;
-    line-height: 1.6;
+    line-height: 1.58;
   }
 
   /* ===== PRINT ===== */
   @media print {
     body { background: #fff; padding: 0; }
-    .page { box-shadow: none; border-radius: 0; max-width: 100%; }
+    .page { box-shadow: none; border-radius: 0; max-width: 100%; min-height: 564mm; overflow: visible; }
+    .body {
+      background: linear-gradient(
+        to right,
+        #f8fafc 0%,
+        #f8fafc 32%,
+        #e2e8f0 32%,
+        #e2e8f0 calc(32% + 1px),
+        #ffffff calc(32% + 1px),
+        #ffffff 100%
+      );
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
     .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .sidebar { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sidebar { background: transparent; border-right: none; }
     .skill-tag.expert { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .header-contact a { color: #94a3b8 !important; }
+    .header-contact a,
+    .header-contact .contact-meta { color: #cbd5e1 !important; }
     a { text-decoration: none !important; }
   }
 
@@ -272,9 +298,13 @@
       <div class="header-left">
         <div class="header-name">Abdan <span>Zam Zam</span> R.</div>
         <div class="header-title">Senior Software Engineer</div>
-        <div class="header-tagline">Building scalable backend systems & full-stack applications. 6+ years shipping production code in government & enterprise. Passionate about AI integration and automation.</div>
+        <div class="header-tagline" id="header-tagline">Architecting scalable backend systems, data pipelines &amp; full-stack applications across enterprise and government.</div>
 
         <div class="header-contact">
+          <span class="contact-meta">
+            <span class="icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg></span>
+            Jakarta Barat, Indonesia
+          </span>
           <a href="tel:+6288286914671">
             <span class="icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></span>
             +62 882-8691-4671
@@ -396,8 +426,8 @@ const cvData = {
     linkedin: "abdanzamzam",
     github: "abdanzamzam"
   },
-  summary: "Building scalable backend systems & full-stack applications. 6+ years shipping production code in government & enterprise. Passionate about AI integration and automation.",
-  about: "Backend and data engineer with over 6 years in the industry, passionate about architecting systems that handle real business impact. Experienced across government and enterprise, from building microservices and data pipelines to full-stack development. Always focused on clean architecture and solutions that scale. Actively exploring AI integration and automation to build smarter systems.",
+  summary: "Architecting scalable backend systems, data pipelines & full-stack applications across enterprise and government.",
+  about: "Backend and data engineer with 6+ years of experience delivering production systems in enterprise and government sectors. Skilled in microservices, event-driven architectures, ETL pipelines, and full-stack development—with a strong focus on clean architecture, reliability, and AI-driven automation.",
   experience: [
     {
       role: "Senior Software Engineer",
@@ -406,11 +436,11 @@ const cvData = {
       location: "Jakarta, Indonesia",
       tech: ["NestJS", "TypeScript", "TypeORM", "PostgreSQL", "Microsoft SQL Server", "Nx Monorepo", "Redis", "Bull Queue", "Apache Kafka", "Temporal", "Azure Blob Storage", "Socket.IO", "Swagger", "Datadog"],
       highlights: [
-        "Developed the Enterprise Sales Performance & Dealer Management System (OSP) for the automotive industry, a Microservices-based platform serving as the national command center for sales monitoring and analytics",
-        "Designed near real-time KPI monitoring dashboards for tracking SPK growth, Delivery Order trends, daily target achievement, vehicle model performance comparison, and after-sales revenue analysis. Empowering management and dealers with data-driven decision-making",
-        "Built lead analytics and sales pipeline management with automated large-volume CSV report exports, delivered directly to users' email without impacting system performance",
-        "Developed a digital PICA (Problem Identification and Corrective Action) workflow for structured dealer issue tracking, documentation, and resolution. Integrated with automated deadline monitoring",
-        "Designed a flexible role-based access control (RBAC) system, ensuring every user level accesses data and reports relevant to their role"
+        "Developed the Enterprise Sales Performance & Dealer Management System (OSP) for the automotive industry, a microservices-based platform serving as the national command center for sales monitoring and analytics.",
+        "Designed near real-time KPI monitoring dashboards tracking SPK growth, Delivery Order trends, daily target achievement, vehicle model performance comparisons, and after-sales revenue analysis to support data-driven decision-making for management and dealers.",
+        "Built lead analytics and sales pipeline management with automated large-volume CSV report exports, delivered directly to users' email without impacting system performance.",
+        "Developed a digital PICA (Problem Identification and Corrective Action) workflow for structured dealer issue tracking, documentation, and resolution, integrated with automated deadline monitoring.",
+        "Designed a flexible role-based access control (RBAC) system ensuring every user level accesses data and reports relevant to their role."
       ]
     },
     {
@@ -420,8 +450,8 @@ const cvData = {
       location: "Jakarta, Indonesia",
       tech: ["Azure Data Factory", "SQL", "Data Warehousing", "Big Data", "ETL", "Microsoft SQL Server", "Cloud Applications"],
       highlights: [
-        "Successfully migrated billions rows of data from various sources to a modern microservice-based system using Azure Data Factory, ensuring data integrity and compatibility",
-        "Built data pipelines and ETL processes for enterprise-scale data migration"
+        "Successfully migrated billions of rows of data from various sources into a modern microservices-based system using Azure Data Factory, ensuring data integrity and compatibility.",
+        "Built data pipelines and ETL processes for enterprise-scale data migration."
       ]
     },
     {
@@ -431,10 +461,10 @@ const cvData = {
       location: "Jakarta, Indonesia",
       tech: ["AngularJS", "Ant Design", "Express.js", "JavaScript", "TypeORM", "MySQL", "Docker", "React.js", "Strapi.js", "TypeScript", "PostgreSQL", "Sequelize.js", "GraphQL", "Node.js", "MobX", "Knex.js", "Koa.js", "Redis"],
       highlights: [
-        "Kyma System Approval Discount: Built REST APIs consumed by frontend, created unit tests and Postman collections using JavaScript, Koa.js, Knex.js, Redis, MySQL, GraphQL",
-        "Intelligence Forecasting System (IFS): Developed APIs and frontend dashboard from Figma designs, integrated backend APIs, deployed apps using Docker with TypeScript, Express.js, TypeORM, React.js, MobX, Ant Design",
-        "SAM1: Built new feature feedback system, fixed bugs from SQA, performed API grooming with backend team, integrated APIs using JavaScript, Angular.js",
-        "Odysseus Strapi: POC for Strapi Headless CMS, developed custom APIs and plugins, custom field for role-based selections, modified import-export plugin for base64 image imports, Docker + Azure Blob setup, unit tests using JavaScript, React.js, PostgreSQL, Strapi.js, GraphQL"
+        "Kyma System Approval Discount: Built REST APIs consumed by the frontend, created unit tests and Postman collections using JavaScript, Koa.js, Knex.js, Redis, MySQL, and GraphQL.",
+        "Intelligence Forecasting System (IFS): Developed APIs and frontend dashboards from Figma designs, integrated backend services, and deployed apps using Docker with TypeScript, Express.js, TypeORM, React.js, MobX, and Ant Design.",
+        "SAM1: Built a new feedback feature, resolved SQA-reported bugs, conducted API grooming with the backend team, and integrated APIs using JavaScript and AngularJS.",
+        "Odysseus Strapi: Built a Strapi Headless CMS POC with custom APIs and plugins, implemented role-based custom selection fields, extended the import-export plugin for Base64 image imports, configured Docker + Azure Blob Storage, and wrote unit tests using JavaScript, React.js, PostgreSQL, Strapi.js, and GraphQL."
       ]
     },
     {
@@ -444,9 +474,9 @@ const cvData = {
       location: "Jakarta, Indonesia",
       tech: ["Express.js", "JavaScript", "RabbitMQ", "SQL", "SOAP", "Kong", "PostgreSQL", "Sequelize.js", "Node.js"],
       highlights: [
-        "Developed RESTful API services and system integrations for logistics applications",
-        "Built data pipelines using Node.js, Express, and RabbitMQ for real-time event processing",
-        "Collaborated with cross-functional teams to design database schemas and API contracts"
+        "Developed RESTful API services and system integrations for logistics applications.",
+        "Built data pipelines using Node.js, Express, and RabbitMQ for real-time event processing.",
+        "Collaborated with cross-functional teams to design database schemas and API contracts."
       ]
     },
     {
@@ -456,22 +486,22 @@ const cvData = {
       location: "Bandar Lampung, Indonesia",
       tech: ["Laravel", "Java", "PHP", "Bootstrap", "WordPress"],
       highlights: [
-        "Co-founded a software house delivering custom applications for SME clients",
-        "Built 15+ web and mobile applications using Laravel, WordPress, and Android (Java)",
-        "Managed full project lifecycle from requirements gathering to deployment and maintenance",
-        "Mentored junior developers and established coding standards and best practices"
+        "Co-founded a software house delivering custom applications for SME clients.",
+        "Built 15+ web and mobile applications using Laravel, WordPress, and Android (Java).",
+        "Managed full project lifecycle from requirements gathering to deployment and maintenance.",
+        "Mentored junior developers and established coding standards and best practices."
       ]
     }
   ],
   education: [
-    { degree: "S1 Informatics Engineering", school: "University of Lampung", period: "2014 - 2021" },
-    { degree: "Full Stack JavaScript Bootcamp", school: "Hacktiv8", period: "Apr - Aug 2021" }
+    { degree: "Full Stack JavaScript Bootcamp", school: "Hacktiv8", period: "Apr - Aug 2021" },
+    { degree: "S1 Informatics Engineering", school: "University of Lampung", period: "2014 - 2021" }
   ],
   skills: {
     backend: {
       expert: ["Node.js", "NestJS", "Express.js", "Laravel", "TypeScript", "PostgreSQL", "Microservices", "REST API"],
       proficient: ["TypeORM", "Redis", "Apache Kafka", "RabbitMQ", "GraphQL"],
-      familiar: ["MySQL", "MongoDB", "Socket.io", "Kong Gateway"]
+      familiar: ["MySQL", "MongoDB", "Socket.io", "Kong API Gateway"]
     },
     frontend: {
       expert: ["React.js", "TailwindCSS", "Next.js", "Vite", "Expo", "Redux"],
@@ -483,7 +513,7 @@ const cvData = {
       proficient: ["n8n", "OpenClaw", "ChatGPT / Claude"],
       familiar: ["GitHub Copilot"]
     },
-    devops: ["Docker", "Linux", "CI/CD", "Cloudflare", "Git", "Nginx"]
+    devops: ["Docker", "Linux Server", "CI/CD", "Cloudflare", "Git/GitHub", "Nginx"]
   },
   languages: [
     { name: "Indonesian", level: "Native" },
@@ -501,22 +531,22 @@ const cvData = {
       name: "Kelola, Finance Management App",
       url: "https://github.com/abdanzamzam/kelola",
       role: "Full Stack Developer",
-      description: "Full-stack personal finance management app. Monorepo with NestJS + React 19 + TanStack Router + PostgreSQL.",
-      tech: ["NestJS", "React", "TypeScript", "PostgreSQL"]
+      description: "Full-stack personal finance management application built with NestJS 11, React 19, TanStack Router, and PostgreSQL 16 in a Turborepo monorepo.",
+      tech: ["NestJS", "React", "TypeScript", "PostgreSQL", "Prisma", "Turborepo"]
     },
     {
       name: "Queue Management System",
       url: "https://github.com/abdanzamzam/queuing-system",
       role: "Full Stack Developer",
-      description: "Real-time queue management platform with Laravel 13, Livewire 4, and WebSocket support via Laravel Reverb.",
+      description: "Real-time queue management platform for service businesses with Laravel 13, Livewire 4, and WebSocket support via Laravel Reverb.",
       tech: ["Laravel", "Livewire", "Reverb", "TailwindCSS"]
     },
     {
       name: "Betta Marketplace",
       url: "",
       role: "Full Stack Developer",
-      description: "Full-featured e-commerce marketplace with auction system, real-time bidding, online payment, and email notifications.",
-      tech: ["NestJS", "Next.js", "PostgreSQL", "Midtrans"]
+      description: "Full-featured e-commerce marketplace for premium betta fish featuring an auction system, real-time bidding, online payment with Midtrans, and email notifications.",
+      tech: ["NestJS", "Next.js", "PostgreSQL", "Midtrans", "Socket.io"]
     },
     {
       name: "Ebook AI Series",
@@ -524,6 +554,13 @@ const cvData = {
       role: "Author",
       description: "Authored a series of technical ebooks on AI topics including Prompt Engineering, AI Automation for Business, and No-Code AI Agent Development.",
       tech: ["Prompt Engineering", "AI Automation", "AI Agents"]
+    },
+    {
+      name: "AI Agent Platform (No-Code)",
+      url: "",
+      role: "Creator & Instructor",
+      description: "Educational platform teaching no-code AI agent creation, automation workflows, and prompt engineering techniques.",
+      tech: ["React", "Node.js", "OpenAI API"]
     }
   ],
   achievements: [
@@ -544,31 +581,32 @@ const cvData = {
       role: "Co-Founder",
       org: "Web Programming Lampung",
       period: "2020 - Present",
-      description: "Co-founded and built a local developer community focused on web technologies, organizing workshops and knowledge-sharing sessions"
+      description: "Co-founded and built a local developer community focused on web technologies, organizing workshops and knowledge-sharing sessions."
     },
     {
       role: "Founder & Tech Educator",
       org: "Lampung Dev",
       period: "Feb 2022 - Present",
-      description: "Creating tech content and tutorials for the Lampung developer community"
+      description: "Creating tech content and tutorials for the Lampung developer community."
     },
     {
       role: "Founder & Educational Writer",
       org: "Termux Web ID",
       period: "2020 - Present",
-      description: "Founded and manage a platform providing educational articles on Termux, Linux, and web development for Indonesian developers"
+      description: "Founded and manage a platform providing educational articles on Termux, Linux, and web development for Indonesian developers."
     },
     {
       role: "Workshop Speaker",
       org: "Universitas Pendidikan Indonesia",
       period: "Nov 2021",
-      description: "Conducted workshop 'Introduction to Laravel for Website Development'"
+      description: "Conducted workshop 'Introduction to Laravel for Website Development' in collaboration with Bisasih Indonesia."
     }
   ]
 };
 
 function render() {
-  // Summary
+  // Tagline & Summary
+  document.getElementById('header-tagline').textContent = cvData.summary;
   document.getElementById('summary-text').textContent = cvData.about;
 
   // Skills
@@ -678,10 +716,12 @@ function render() {
     const item = document.createElement('div');
     item.className = 'project-item';
     const techHtml = p.tech ? p.tech.map(t => `<span>${t}</span>`).join('') : '';
-    const urlHtml = p.url ? `<a href="${p.url}" target="_blank">🔗</a>` : '';
+    const urlHtml = p.url
+      ? `<a href="${p.url}" target="_blank" title="View repository"><svg class="project-link-icon" viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zm5 16H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7z"/></svg></a>`
+      : '';
     item.innerHTML = `
       <div class="project-header">
-        <div class="project-name">${p.name} ${urlHtml}</div>
+        <div class="project-name">${p.name}${urlHtml}</div>
         <span class="project-role">${p.role}</span>
       </div>
       <div class="project-desc">${p.description}</div>

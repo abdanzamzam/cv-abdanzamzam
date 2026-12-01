@@ -10,20 +10,18 @@ personal:
   website: "ngedev.web.id"
   linkedin: "abdanzamzam"
   github: "abdanzamzam"
+  npm: "abdanzamzam"
   photo: "" # optional path to photo
 
 summary: >
-  Building scalable backend systems & full-stack applications. 6+ years
-  shipping production code in government & enterprise. Passionate about AI
-  integration and automation.
+  Architecting scalable backend systems, data pipelines & full-stack
+  applications across enterprise and government.
 
 about: >
-  Backend and data engineer with over 6 years in the industry, passionate
-  about architecting systems that handle real business impact. Experienced
-  across government and enterprise, from building microservices and data
-  pipelines to full-stack development. Always focused on clean architecture
-  and solutions that scale. Actively exploring AI integration and automation
-  to build smarter systems.
+  Backend and data engineer with 6+ years of experience delivering production
+  systems in enterprise and government sectors. Skilled in microservices,
+  event-driven architectures, ETL pipelines, and full-stack development—with a
+  strong focus on clean architecture, reliability, and AI-driven automation.
 
 experience:
   - company: "PT Astra International Tbk"
@@ -46,11 +44,11 @@ experience:
       - "Swagger"
       - "Datadog"
     highlights:
-      - "Developed the Enterprise Sales Performance & Dealer Management System (OSP) for the automotive industry. A Microservices-based platform serving as the national command center for sales monitoring and analytics"
-      - "Designed near real-time KPI monitoring dashboards for tracking SPK growth, Delivery Order trends, daily target achievement, vehicle model performance comparison, and after-sales revenue analysis. Empowering management and dealers with data-driven decision-making"
-      - "Built lead analytics and sales pipeline management with automated large-volume CSV report exports, delivered directly to users' email without impacting system performance"
-      - "Developed a digital PICA (Problem Identification and Corrective Action) workflow for structured dealer issue tracking, documentation, and resolution. Integrated with automated deadline monitoring"
-      - "Designed a flexible role-based access control (RBAC) system, ensuring every user level accesses data and reports relevant to their role"
+      - "Developed the Enterprise Sales Performance & Dealer Management System (OSP) for the automotive industry, a microservices-based platform serving as the national command center for sales monitoring and analytics."
+      - "Designed near real-time KPI monitoring dashboards tracking SPK growth, Delivery Order trends, daily target achievement, vehicle model performance comparisons, and after-sales revenue analysis to support data-driven decision-making for management and dealers."
+      - "Built lead analytics and sales pipeline management with automated large-volume CSV report exports, delivered directly to users' email without impacting system performance."
+      - "Developed a digital PICA (Problem Identification and Corrective Action) workflow for structured dealer issue tracking, documentation, and resolution, integrated with automated deadline monitoring."
+      - "Designed a flexible role-based access control (RBAC) system ensuring every user level accesses data and reports relevant to their role."
 
   - company: "PT Astra International Tbk"
     role: "Data Engineer"
@@ -65,8 +63,8 @@ experience:
       - "Microsoft SQL Server"
       - "Cloud Applications"
     highlights:
-      - "Successfully migrated billions rows of data from various sources to a modern microservice-based system using Azure Data Factory, ensuring data integrity and compatibility"
-      - "Built data pipelines and ETL processes for enterprise-scale data migration"
+      - "Successfully migrated billions of rows of data from various sources into a modern microservices-based system using Azure Data Factory, ensuring data integrity and compatibility."
+      - "Built data pipelines and ETL processes for enterprise-scale data migration."
 
   - company: "PT Astra International Tbk"
     role: "Software Engineer"
@@ -92,10 +90,10 @@ experience:
       - "Koa.js"
       - "Redis"
     highlights:
-      - "Kyma System Approval Discount: Built REST APIs consumed by frontend, created unit tests and Postman collections using JavaScript, Koa.js, Knex.js, Redis, MySQL, GraphQL"
-      - "Intelligence Forecasting System (IFS): Developed APIs and frontend dashboard from Figma designs, integrated backend APIs, deployed apps using Docker with TypeScript, Express.js, TypeORM, React.js, MobX, Ant Design"
-      - "SAM1: Built new feature feedback system, fixed bugs from SQA, performed API grooming with backend team, integrated APIs using JavaScript, Angular.js"
-      - "Odysseus Strapi: POC for Strapi Headless CMS, developed custom APIs and plugins, custom field for role-based selections, modified import-export plugin for base64 image imports, Docker + Azure Blob setup, unit tests using JavaScript, React.js, PostgreSQL, Strapi.js, GraphQL"
+      - "Kyma System Approval Discount: Built REST APIs consumed by the frontend, created unit tests and Postman collections using JavaScript, Koa.js, Knex.js, Redis, MySQL, and GraphQL."
+      - "Intelligence Forecasting System (IFS): Developed APIs and frontend dashboards from Figma designs, integrated backend services, and deployed apps using Docker with TypeScript, Express.js, TypeORM, React.js, MobX, and Ant Design."
+      - "SAM1: Built a new feedback feature, resolved SQA-reported bugs, conducted API grooming with the backend team, and integrated APIs using JavaScript and AngularJS."
+      - "Odysseus Strapi: Built a Strapi Headless CMS POC with custom APIs and plugins, implemented role-based custom selection fields, extended the import-export plugin for Base64 image imports, configured Docker + Azure Blob Storage, and wrote unit tests using JavaScript, React.js, PostgreSQL, Strapi.js, and GraphQL."
 
   - company: "PT Pelindo Solusi Digital"
     role: "Backend Developer"
@@ -112,9 +110,9 @@ experience:
       - "Sequelize.js"
       - "Node.js"
     highlights:
-      - "Developed RESTful API services and system integrations for logistics applications"
-      - "Built data pipelines using Node.js, Express, and RabbitMQ for real-time event processing"
-      - "Collaborated with cross-functional teams to design database schemas and API contracts"
+      - "Developed RESTful API services and system integrations for logistics applications."
+      - "Built data pipelines using Node.js, Express, and RabbitMQ for real-time event processing."
+      - "Collaborated with cross-functional teams to design database schemas and API contracts."
 
   - company: "Freelancer"
     role: "Full Stack Developer (Co-founder)"
@@ -127,21 +125,21 @@ experience:
       - "Bootstrap"
       - "WordPress"
     highlights:
-      - "Co-founded a software house delivering custom applications for SME clients"
-      - "Built 15+ web and mobile applications using Laravel, WordPress, and Android (Java)"
-      - "Managed full project lifecycle from requirements gathering to deployment and maintenance"
-      - "Mentored junior developers and established coding standards and best practices"
+      - "Co-founded a software house delivering custom applications for SME clients."
+      - "Built 15+ web and mobile applications using Laravel, WordPress, and Android (Java)."
+      - "Managed full project lifecycle from requirements gathering to deployment and maintenance."
+      - "Mentored junior developers and established coding standards and best practices."
 
 education:
+  - institution: "Hacktiv8"
+    degree: "Full Stack JavaScript Bootcamp"
+    period: "Apr - Aug 2021"
+    notes: "Intensive full-stack bootcamp covering Node.js, React, and modern web development"
+
   - institution: "University of Lampung"
     degree: "S1 Informatics Engineering"
     period: "2014 - 2021"
     notes: ""
-
-  - institution: "Hacktiv8"
-    degree: "Full Stack JavaScript Bootcamp"
-    period: "April - August 2021"
-    notes: "Intensive full-stack bootcamp covering Node.js, React, and modern web development"
 
 skills:
   backend:
@@ -223,37 +221,42 @@ projects:
 
   - name: "Kelola, Finance Management App"
     url: "https://github.com/abdanzamzam/kelola"
+    role: "Full Stack Developer"
     description: >
       Full-stack personal finance management application built with
-      NestJS 11, React 19, TanStack Router, and PostgreSQL 16.
-      Monorepo architecture using Turborepo.
+      NestJS 11, React 19, TanStack Router, and PostgreSQL 16 in a
+      Turborepo monorepo.
     tech: "NestJS, React, TypeScript, PostgreSQL, Prisma, Turborepo"
 
   - name: "Queue Management System"
     url: "https://github.com/abdanzamzam/queuing-system"
+    role: "Full Stack Developer"
     description: >
-      Real-time queue management platform for service businesses using
-      Laravel 13, Livewire 4, and Laravel Reverb for WebSocket support.
+      Real-time queue management platform for service businesses with
+      Laravel 13, Livewire 4, and WebSocket support via Laravel Reverb.
     tech: "Laravel, Livewire, Reverb, TailwindCSS"
 
   - name: "Betta Marketplace"
     url: ""
+    role: "Full Stack Developer"
     description: >
-      Full-featured e-commerce marketplace for premium betta fish.
-      Includes auction system, real-time bidding, online payment
-      with Midtrans, and email notifications.
+      Full-featured e-commerce marketplace for premium betta fish featuring
+      an auction system, real-time bidding, online payment with Midtrans,
+      and email notifications.
     tech: "NestJS, Next.js, PostgreSQL, Midtrans, Socket.io"
 
   - name: "Ebook AI Series"
     url: ""
+    role: "Author"
     description: >
       Authored a series of technical ebooks on AI topics including
       Prompt Engineering, AI Automation for Business, and No-Code AI
-      Agent Development. Distributed through personal platform.
+      Agent Development.
     tech: "Prompt Engineering, AI Automation, AI Agents"
 
   - name: "AI Agent Platform (No-Code)"
     url: ""
+    role: "Creator & Instructor"
     description: >
       Educational platform teaching no-code AI agent creation,
       automation workflows, and prompt engineering techniques.
@@ -294,19 +297,19 @@ volunteer:
   - organization: "Web Programming Lampung"
     role: "Co-Founder"
     period: "2020 - Present"
-    description: "Co-founded and built a local developer community focused on web technologies, organizing workshops and knowledge-sharing sessions"
+    description: "Co-founded and built a local developer community focused on web technologies, organizing workshops and knowledge-sharing sessions."
 
   - organization: "Lampung Dev"
     role: "Founder & Tech Educator"
     period: "Feb 2022 - Present"
-    description: "Creating tech content and tutorials for the Lampung developer community"
+    description: "Creating tech content and tutorials for the Lampung developer community."
 
   - organization: "Termux Web ID"
     role: "Founder & Educational Writer"
     period: "2020 - Present"
-    description: "Founded and manage a platform providing educational articles on Termux, Linux, and web development for Indonesian developers"
+    description: "Founded and manage a platform providing educational articles on Termux, Linux, and web development for Indonesian developers."
 
   - organization: "Universitas Pendidikan Indonesia"
     role: "Workshop Speaker"
-    period: "November 2021"
-    description: "Conducted workshop 'Introduction to Laravel for Website Development' in collaboration with Bisasih Indonesia"
+    period: "Nov 2021"
+    description: "Conducted workshop 'Introduction to Laravel for Website Development' in collaboration with Bisasih Indonesia."
